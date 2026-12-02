@@ -2,7 +2,7 @@
 
 Project 039 of Project 100, Level 4 — Full-Stack Engineering. A React/TypeScript and FastAPI local configuration workspace with SQLite persistence, project/environment boundaries, optimistic revisions, atomic configuration history and a deterministic evaluation playground.
 
-Local implementation and verification **PASS**: 121 backend tests, 47 frontend tests and eight actual full-stack browser cases. Source publication and matching CI are pending. Personal documentation review, walkthrough and independent practice remain pending.
+**Implemented — local verification and source release PASS:** 121 backend tests, 47 frontend tests and eight actual full-stack browser cases. The [`31db9c443bfa987ca5f50aae577cbf38775a8e95`](https://github.com/davidkairu1999/039-feature-flag-management-platform/commit/31db9c443bfa987ca5f50aae577cbf38775a8e95) application revision passed [Full-stack verification — run 46978271242](https://github.com/davidkairu1999/039-feature-flag-management-platform/actions/runs/46978271242). See [release checkpoint](docs/release.md). Personal documentation review, walkthrough and independent practice remain pending.
 
 ## Install and run
 

@@ -4,14 +4,14 @@ Date: **2026-12-02**. Level 4 — Full-Stack Engineering. Product label: **Relay
 
 ## Delivery status
 
-**PARTIAL — local implementation and verification PASS; source publication and matching CI pending.** Personal learning remains pending. The project is not Completed.
+**Implemented — local verification and source release PASS.** Personal learning remains pending. The project is not Completed.
 
 | Release evidence | State |
 | --- | --- |
-| Intended repository | `davidkairu1999/039-feature-flag-management-platform`; publication pending |
-| Verified application commit | Pending |
-| Matching successful workflow | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository | [davidkairu1999/039-feature-flag-management-platform](https://github.com/davidkairu1999/039-feature-flag-management-platform); authorized owner, `main` |
+| Verified application commit | [`31db9c443bfa987ca5f50aae577cbf38775a8e95`](https://github.com/davidkairu1999/039-feature-flag-management-platform/commit/31db9c443bfa987ca5f50aae577cbf38775a8e95) |
+| Matching successful workflow | [Full-stack verification — run 46978271242](https://github.com/davidkairu1999/039-feature-flag-management-platform/actions/runs/46978271242) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
 | Documentation review / walkthrough / independent change | Pending |
 
 ## Implementation and architecture
@@ -31,9 +31,9 @@ Canonical compact JSON and full SHA-256 produce a stable 0–9,999 bucket; whole
 | Frontend quality/build/audit | PASS — reproducible install, ESLint, strict TypeScript, production build and audit with zero vulnerabilities |
 | Actual full-stack browser workflows | PASS — eight tests in 8.7 seconds against actual HTTP/SQLite |
 | Responsive/accessibility/screenshots | PASS — 375/768/1440px keyboard, axe zero violations, no document overflow/page errors and actual screenshots; independent visual review passed |
-| Published source and matching CI | Pending |
+| Published source and matching CI | PASS — all 55 application file blobs matched; clean synchronized application tree and successful matching workflow |
 
-See [verification](verification.md) for measured coverage, real installed-package/browser scope and evidence boundaries, and [demonstration](demo.md) for actual screenshots. Source publication remains pending.
+See [verification](verification.md) for measured coverage, real installed-package/browser scope and evidence boundaries, and [demonstration](demo.md) for actual screenshots. [Release evidence](release.md) identifies the immutable application SHA and its successful workflow. CI passed 121 backend tests in 6.14 seconds, 47 frontend tests in 3.05 seconds and eight browser cases in 13.6 seconds; local frontend/browser timings were 2.08/8.7 seconds.
 
 ## Decisions and limitations
 
@@ -54,4 +54,4 @@ The independent challenge is **explicit fictional allow-list overrides with docu
 
 **Draft résumé evidence:** Built a React/TypeScript and FastAPI feature-flag workspace with scoped SQLite configuration, revision-guarded atomic history and deterministic SHA-256 rollouts; verified exact rollout boundaries, conflict recovery and project/environment isolation through 121 backend tests, 47 frontend tests and eight actual full-stack browser cases.
 
-This describes verified implementation evidence; source publication and personal learning remain pending.
+This describes verified implementation and source-release evidence. Personal learning remains pending.

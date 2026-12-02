@@ -22,7 +22,7 @@ Open `http://127.0.0.1:8039`. A fresh seed contains Demo storefront and Practice
 6. Edit without saving and confirm evaluation is disabled with a save/discard explanation. Discard to evaluate the saved state, or save explicitly and compare the unchanged bucket with the new threshold/revision.
 7. Use a second update to make a local draft stale. Preserve it on 409, compare and explicitly reload. Retry a failed request and reload to verify persistence.
 
-Local verification passed 121 backend tests, 47 frontend tests and eight actual full-stack browser cases (8.7 seconds); scope and limitations are recorded in [verification](verification.md). Source publication and matching CI remain pending. Explicit fictional allow-list overrides remain unimplemented independent practice.
+Local verification passed 121 backend tests, 47 frontend tests and eight actual full-stack browser cases (8.7 seconds); scope and limitations are recorded in [verification](verification.md). **Implemented — source release PASS.** The [`31db9c443bfa987ca5f50aae577cbf38775a8e95`](https://github.com/davidkairu1999/039-feature-flag-management-platform/commit/31db9c443bfa987ca5f50aae577cbf38775a8e95) application revision passed [Full-stack verification — run 46978271242](https://github.com/davidkairu1999/039-feature-flag-management-platform/actions/runs/46978271242). CI repeated all 121 backend, 47 frontend and eight browser cases. See [release checkpoint](release.md); shared integration was pending at that checkpoint and is tracked separately in the consolidated batch report. Explicit fictional allow-list overrides remain unimplemented independent practice.
 
 ## Screenshots
 

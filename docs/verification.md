@@ -1,6 +1,6 @@
 # Verification record
 
-Date: **2026-12-02**. Local implementation checks **PASS**; source publication and matching CI are pending. All projects, configurations and subject identifiers are fictional; tests use isolated local databases.
+Date: **2026-12-02**. **Implemented — local verification and source release PASS.** The published application commit has matching successful CI. All projects, configurations and subject identifiers are fictional; tests use isolated local databases.
 
 | Check | Actual result |
 | --- | --- |
@@ -20,6 +20,7 @@ Local frontend checks used Node 24.22.3. The 47 unit cases comprise 16 API valid
 ## Browser scope
 
 Playwright owns a disposable SQLite database and serves the production frontend through the actual FastAPI backend on loopback port 8039. Pristine screenshots precede configuration mutations. The eight passing cases cover:
+
 1. Three viewport cases verify pristine development flags, keyboard navigation, dialog focus/Escape, axe, overflow and page errors. Each evaluates `new_checkout/SYN-ALPHA` through actual HTTP and asserts bucket 2,677, threshold 5,000, included/true and revision 1 before capture.
 2. Boundary/default behavior verifies exact buckets 4,999 included and 5,000 excluded at 50%, buckets 0/9,999, disabled/zero/full settings, safe missing configuration and repeat/reload consistency. Exact result label/value pairs match the server response.
 3. Search and scope switching prove project/environment independence, staging's two saved snapshots, cleared evaluation results and history table/API agreement.
@@ -39,8 +40,13 @@ Coverage measures executed code, not correctness. Dependency audits concern know
 
 | Release evidence | State |
 | --- | --- |
-| Public repository and ownership | Pending |
-| Verified application commit and matching CI | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository and ownership | [davidkairu1999/039-feature-flag-management-platform](https://github.com/davidkairu1999/039-feature-flag-management-platform); verified public owner and `main` |
+| Verified application commit | [`31db9c443bfa987ca5f50aae577cbf38775a8e95`](https://github.com/davidkairu1999/039-feature-flag-management-platform/commit/31db9c443bfa987ca5f50aae577cbf38775a8e95); all 55 remote file blobs matched local source/screenshots, with a clean synchronized application tree |
+| Matching successful CI | [Full-stack verification — run 46978271242](https://github.com/davidkairu1999/039-feature-flag-management-platform/actions/runs/46978271242) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
+
+Independent inspection of completed run `46978271242` and job `143811827191` confirmed actual checkout of the application SHA and successful logs: 121 pytest tests in 6.14 seconds, 47 Vitest tests in 3.05 seconds and eight Playwright tests in 13.6 seconds. CI frontend coverage percentages match the local measurements above. Clean audits, no-isolation packages, isolated installed import, buckets across separate processes/hash seeds and installed-wheel HTTP/restart checks passed. Local frontend/browser timings were 2.08/8.7 seconds.
+
+CI checked 16 Python files including the root safeguard script; local backend checks covered 15. CI used Python 3.12.16 versus local 3.12.14, and both used Node 24.22.3. The requested pinned HTTPX TestClient stack emits a passing Starlette deprecation warning recommending httpx2; migration remains a maintenance limitation. Verification artifact `15658345797` was uploaded. See [release evidence](release.md) for the application revision and subsequent documentation checkpoint distinction.
 
 Personal review, walkthrough and independent allow-list practice remain pending.
